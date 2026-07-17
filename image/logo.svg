@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 100" width="100%" height="100%">
+  <defs>
+    <!-- Import branding fonts inside SVG for perfect rendering -->
+    <style type="text/css">
+      @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&amp;family=Montserrat:wght@400&amp;display=swap');
+      .ap-left-wing {
+        fill: var(--logo-white-part, #FFFFFF);
+        transition: fill 0.35s ease;
+      }
+      .ap-right-wing {
+        fill: #C9A667;
+      }
+      .wordmark {
+        font-family: 'Cormorant Garamond', 'Playfair Display', serif;
+        font-weight: 600;
+        font-size: 26px;
+        fill: var(--logo-white-part, #FFFFFF);
+        letter-spacing: 0.04em;
+        transition: fill 0.35s ease;
+      }
+      .tagline {
+        font-family: 'Montserrat', sans-serif;
+        font-weight: 400;
+        font-size: 8.5px;
+        fill: #C9A667;
+        letter-spacing: 0.28em;
+      }
+    </style>
+  </defs>
+
+  <g id="logo-mark" transform="translate(10, 10)">
+    <!-- Left Wing (White Part) - Stylized wing block -->
+    <path class="ap-left-wing" d="M 15 20 L 45 20 L 35 60 L 5 60 Z" />
+    <path class="ap-left-wing" d="M 23 65 L 53 65 L 47 90 L 17 90 Z" opacity="0.85" />
+    
+    <!-- Right Wing (Gold Part) - Angled opposite -->
+    <path class="ap-right-wing" d="M 50 20 L 80 20 L 90 60 L 60 60 Z" />
+    <path class="ap-right-wing" d="M 58 65 L 88 65 L 82 90 L 52 90 Z" opacity="0.85" />
+  </g>
+
+  <g id="brand-text" transform="translate(118, 48)">
+    <text class="wordmark" x="0" y="0">ANNAM PARTNERS</text>
+    <text class="tagline" x="2" y="24">FROM VISION TO VALUE</text>
+  </g>
+</svg>

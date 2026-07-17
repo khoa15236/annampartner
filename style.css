@@ -1,0 +1,17 @@
+/*
+Theme Name: Annam Partners
+Theme URI: https://annampartners.vn/
+Author: Go Media
+Author URI: https://gomedia.vn/
+Description: WordPress theme cho ANNAM PARTNERS - Công ty TNHH Tư vấn đầu tư. Phong cách corporate luxury, tông navy - gold, có sáng/tối và song ngữ VN-EN.
+Version: 1.0.0
+Requires at least: 6.0
+Tested up to: 6.5
+Requires PHP: 8.0
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: annam
+Tags: corporate, luxury, investment, bilingual, dark-mode
+*/
+
+/* Toàn bộ visual styles nằm ở css/theme.css — file này chỉ chứa theme header theo yêu cầu WordPress */
