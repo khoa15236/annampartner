@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="dark">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="">
+	<script>
+	/* ── ANNAM LANGUAGE MANAGER ─────────────────────────────────────────────
+	 * Manages the VN/EN button. Calls the real doGTranslate() from the
+	 * GTranslate plugin. Because that script loads asynchronously, we poll
+	 * every 200 ms until the function is available, then fire the translation.
+	 * UI feedback (active state, sliding highlight) is applied instantly.
+	 * ─────────────────────────────────────────────────────────────────────── */
+	(function () {
+		window.annamLang = {
+			_pending : null,
+			_timer   : null,
+
+			setLang: function (langPair) {
+				var targetLang = langPair.split('|')[1];
+				var langCode   = (targetLang === 'vi') ? 'vn' : 'en';
+
+				/* 1. Update UI immediately */
+				var buttons = document.querySelectorAll('.lang-btn');
+				buttons.forEach(function (btn) {
+					btn.classList.toggle('active', btn.getAttribute('data-lang') === langCode);
+				});
+				var hl  = document.getElementById('lang-highlight');
+				var act = document.querySelector('.lang-btn.active');
+				if (hl && act) {
+					hl.style.width     = act.offsetWidth + 'px';
+					hl.style.transform = 'translateX(' + act.offsetLeft + 'px)';
+				}
+
+				/* 2. Persist choice in cookie */
+				document.cookie = 'annam_lang=' + langCode + '; path=/; max-age=31536000; SameSite=Lax';
+
+				/* 3. Queue translation call — will retry until plugin is ready */
+				this._pending = langPair;
+				if (this._timer) clearInterval(this._timer);
+				this._timer = setInterval(function () {
+					if (typeof doGTranslate === 'function') {
+						clearInterval(window.annamLang._timer);
+						window.annamLang._timer = null;
+						doGTranslate(window.annamLang._pending);
+						window.annamLang._pending = null;
+					}
+				}, 200);
+			}
+		};
+	}());
+	</script>
+	<meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />
+
+	<!-- This site is optimized with the Yoast SEO plugin v28.0 - https://yoast.com/product/yoast-seo-wordpress/ -->
+	<title>Năng lực - go media</title>
+	<meta name="description" content="NĂNG LỰC ĐIỀU HÀNH Hồ sơ năng lực ĐÁNH GIÁ CHỈ SỐ Nền tảng bento chỉ số hiệu suất Chúng tôi lượng hóa sự uy tín và năng lực hỗ trợ đầu tư bằng các mục tiêu…" />
+	<link rel="canonical" href="nang-luc.html" />
+	<meta property="og:locale" content="en_US" />
+	<meta property="og:type" content="article" />
+	<meta property="og:title" content="Năng lực - go media" />
+	<meta property="og:description" content="NĂNG LỰC ĐIỀU HÀNH Hồ sơ năng lực ĐÁNH GIÁ CHỈ SỐ Nền tảng bento chỉ số hiệu suất Chúng tôi lượng hóa sự uy tín và năng lực hỗ trợ đầu tư bằng các mục tiêu…" />
+	<meta property="og:url" content="/nang-luc/" />
+	<meta property="og:site_name" content="go media" />
+	<meta property="article:modified_time" content="2026-07-16T08:04:59+00:00" />
+	<meta property="og:image" content="https://images.unsplash.com/photo-1497366216548-37526070297c?ixlib=rb-4.0.3&#038;auto=format&#038;fit=crop&#038;w=2070&#038;q=80" />
+	<meta name="twitter:card" content="summary_large_image" />
+	<meta name="twitter:label1" content="Est. reading time" />
+	<meta name="twitter:data1" content="2 minutes" />
+	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https:\/\/schema.org","@graph":[{"@type":"WebPage","@id":"http:\/\/go-media.local\/nang-luc\/","url":"http:\/\/go-media.local\/nang-luc\/","name":"Năng lực - go media","isPartOf":{"@id":"http:\/\/go-media.local\/#website"},"primaryImageOfPage":{"@id":"http:\/\/go-media.local\/nang-luc\/#primaryimage"},"image":{"@id":"http:\/\/go-media.local\/nang-luc\/#primaryimage"},"thumbnailUrl":"https:\/\/images.unsplash.com\/photo-1497366216548-37526070297c?ixlib=rb-4.0.3&#038;auto=format&#038;fit=crop&#038;w=2070&#038;q=80","datePublished":"2026-07-15T07:25:49+00:00","dateModified":"2026-07-16T08:04:59+00:00","description":"NĂNG LỰC ĐIỀU HÀNH Hồ sơ năng lực ĐÁNH GIÁ CHỈ SỐ Nền tảng bento chỉ số hiệu suất Chúng tôi lượng hóa sự uy tín và năng lực hỗ trợ đầu tư bằng các mục tiêu…","breadcrumb":{"@id":"http:\/\/go-media.local\/nang-luc\/#breadcrumb"},"inLanguage":"en-US","potentialAction":[{"@type":"ReadAction","target":["http:\/\/go-media.local\/nang-luc\/"]}]},{"@type":"ImageObject","inLanguage":"en-US","@id":"http:\/\/go-media.local\/nang-luc\/#primaryimage","url":"https:\/\/images.unsplash.com\/photo-1497366216548-37526070297c?ixlib=rb-4.0.3&#038;auto=format&#038;fit=crop&#038;w=2070&#038;q=80","contentUrl":"https:\/\/images.unsplash.com\/photo-1497366216548-37526070297c?ixlib=rb-4.0.3&#038;auto=format&#038;fit=crop&#038;w=2070&#038;q=80"},{"@type":"BreadcrumbList","@id":"http:\/\/go-media.local\/nang-luc\/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"http:\/\/go-media.local\/"},{"@type":"ListItem","position":2,"name":"Năng lực"}]},{"@type":"WebSite","@id":"http:\/\/go-media.local\/#website","url":"http:\/\/go-media.local\/","name":"go media","description":"","potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"http:\/\/go-media.local\/?s={search_term_string}"},"query-input":{"@type":"PropertyValueSpecification","valueRequired":true,"valueName":"search_term_string"}}],"inLanguage":"en-US"}]}</script>
+	<!-- / Yoast SEO plugin. -->
+
+
+<link rel='dns-prefetch' href='//fonts.googleapis.com' />
+<link rel="alternate" title="oEmbed (JSON)" type="application/json+oembed" href="/wp-json/oembed/1.0/embed?url=http%3A%2F%2Fgo-media.local%2Fnang-luc%2F" />
+<link rel="alternate" title="oEmbed (XML)" type="text/xml+oembed" href="/wp-json/oembed/1.0/embed?url=http%3A%2F%2Fgo-media.local%2Fnang-luc%2F&#038;format=xml" />
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<style id="wp-emoji-styles-inline-css">
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+/*# sourceURL=wp-emoji-styles-inline-css */
+</style>
+<style id="wp-block-library-inline-css">
+:root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}:root .has-text-align-center{text-align:center}:root .has-text-align-left{text-align:left}:root .has-text-align-right{text-align:right}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{word-wrap:normal!important;border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style*=border-color]){border-style:solid}html :where([style*=border-top-color]){border-top-style:solid}html :where([style*=border-right-color]){border-right-style:solid}html :where([style*=border-bottom-color]){border-bottom-style:solid}html :where([style*=border-left-color]){border-left-style:solid}html :where([style*=border-width]){border-style:solid}html :where([style*=border-top-width]){border-top-style:solid}html :where([style*=border-right-width]){border-right-style:solid}html :where([style*=border-bottom-width]){border-bottom-style:solid}html :where([style*=border-left-width]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}
+
+/*# sourceURL=/wp-includes/css/dist/block-library/common.min.css */
+</style>
+<style id="classic-theme-styles-inline-css">
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+/*# sourceURL=/wp-includes/css/classic-themes.min.css */
+</style>
+
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}:where(body) { margin: 0; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+
+<link rel='stylesheet' id='contact-form-7-css' href='/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=6.1.6' media='all' />
+<link rel='stylesheet' id='annam-google-fonts-css' href='https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&#038;family=Cormorant+Garamond:wght@300;400;500;600;700&#038;family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&#038;display=swap' media='all' />
+<link rel='stylesheet' id='annam-theme-style-css' href='./css/theme.css?ver=1.1.0' media='all' />
+<link rel="https://api.w.org/" href="/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="/wp-json/wp/v2/pages/39" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="/xmlrpc.php?rsd" />
+<meta name="generator" content="WordPress 7.0.1" />
+<link rel='shortlink' href='/?p=39' />
+</head>
+<body class="wp-singular page-template page-template-template-nangluc page-template-template-nangluc-php page page-id-39 wp-theme-annam-theme">
+
+
+<!-- Scroll Progress Bar -->
+<div class="scroll-progress" id="scroll-progress"></div>
+
+<!-- ──────────────────────────────────────────────────────────────
+     SITE HEADER
+ ────────────────────────────────────────────────────────────── -->
+<header class="site-header" id="site-header">
+	<div class="container header-inner">
+
+		<!-- ▌Logo -->
+		<a href="index.html" class="header-logo" rel="home">
+							<img src="./image/logo.svg"
+				     alt="go media"
+				     width="40" height="40" loading="eager">
+				<div class="logo-wordmark notranslate">
+					<div class="logo-name">Annam Partners</div>
+					<div class="logo-tag">From Vision to Value</div>
+				</div>
+					</a>
+
+		<!-- ▌Primary Navigation (desktop) -->
+		<nav class="header-nav" role="navigation" aria-label="Primary">
+			<ul class="nav-list"><span class="nav-indicator" id="nav-indicator"></span><li class=""><a href="index.html">Trang chủ</a></li><li class="has-dropdown"><a href="gioi-thieu.html">Giới thiệu<svg class="dropdown-caret" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></a><ul class="sub-menu"><li><a href="lanh-dao.html">Ban lãnh đạo</a></li><li><a href="quy-trinh.html">Quy trình</a></li></ul></li><li class=""><a href="dich-vu.html">Dịch vụ</a></li><li class="current-menu-item"><a href="nang-luc.html">Năng lực</a></li><li class="has-dropdown"><a href="du-an.html">Dự án<svg class="dropdown-caret" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></a><ul class="sub-menu"><li><a href="thanh-tuu.html">Thành tựu</a></li><li><a href="thu-vien.html">Thư viện</a></li></ul></li><li class=""><a href="blog.html">Blog</a></li><li class=""><a href="lien-he.html">Liên hệ</a></li></ul>		</nav>
+
+		<!-- ▌Header Actions -->
+		<div class="header-actions">
+
+			<!-- Dark / Light toggle -->
+			<button id="btn-theme" class="btn-theme" aria-label="Toggle theme" title="Chuyển giao diện">
+				<!-- Sun (shown in dark mode) -->
+				<svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+					<path d="M12 16a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm0 2a1 1 0 0 1 1 1v1a1 1 0 1 1-2 0v-1a1 1 0 0 1 1-1Zm0-14a1 1 0 0 1 1 1v1a1 1 0 1 1-2 0V5a1 1 0 0 1 1-1Zm8 7a1 1 0 0 1 0 2h-1a1 1 0 1 1 0-2h1Zm-14 0a1 1 0 0 1 0 2H5a1 1 0 1 1 0-2h1Zm11.07-5.07a1 1 0 0 1 0 1.414l-.707.707a1 1 0 1 1-1.414-1.414l.707-.707a1 1 0 0 1 1.414 0ZM7.05 16.95a1 1 0 0 1 0 1.414l-.707.707a1 1 0 1 1-1.414-1.414l.707-.707a1 1 0 0 1 1.414 0Zm12.314 1.414a1 1 0 0 1-1.414 0l-.707-.707a1 1 0 1 1 1.414-1.414l.707.707a1 1 0 0 1 0 1.414ZM7.757 6.343a1 1 0 0 1-1.414 0l-.707-.707A1 1 0 1 1 7.05 4.222l.707.707a1 1 0 0 1 0 1.414Z"/>
+				</svg>
+				<!-- Moon (shown in light mode) -->
+				<svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+					<path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79Z"/>
+				</svg>
+			</button>
+
+			<!-- VN / EN Language switcher -->
+			<div class="lang-switcher notranslate" role="group" aria-label="Language">
+				<span class="lang-highlight" id="lang-highlight"></span>
+								<button type="button" class="lang-btn active" data-lang="vn" id="lang-vn" onclick="window.annamLang.setLang('vi|vi')">VN</button>
+				<button type="button" class="lang-btn" data-lang="en" id="lang-en" onclick="window.annamLang.setLang('vi|en')">EN</button>
+			</div>
+
+			<!-- Mobile Hamburger -->
+			<button class="btn-hamburger" id="btn-hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
+				<span></span>
+				<span></span>
+				<span></span>
+			</button>
+		</div>
+
+	</div><!-- .header-inner -->
+</header>
+
+<!-- ──────────────────────────────────────────────────────────────
+     MOBILE NAVIGATION DRAWER
+ ────────────────────────────────────────────────────────────── -->
+<div class="mobile-nav-overlay" id="mobile-nav-overlay" aria-hidden="true"></div>
+
+<nav class="mobile-nav-drawer" id="mobile-nav" aria-label="Mobile navigation" aria-hidden="true">
+	<a href="index.html">Trang chủ</a><a href="gioi-thieu.html">Giới thiệu</a><a href="lanh-dao.html" class="mobile-nav-sub">Ban lãnh đạo</a><a href="quy-trinh.html" class="mobile-nav-sub">Quy trình</a><a href="dich-vu.html">Dịch vụ</a><a href="nang-luc.html">Năng lực</a><a href="du-an.html">Dự án</a><a href="thanh-tuu.html" class="mobile-nav-sub">Thành tựu</a><a href="thu-vien.html" class="mobile-nav-sub">Thư viện</a><a href="blog.html">Blog</a><a href="lien-he.html">Liên hệ</a>
+	<div class="mobile-nav-actions">
+		<a href="lien-he.html" class="cta-btn primary" style="font-size:0.7rem; padding:11px 22px;">
+			Liên hệ ngay		</a>
+	</div>
+</nav>
+
+<main id="main" class="site-main" style="padding-top: 76px; min-height: 80vh;">
+
+<!-- 1. Header Banner -->
+<div class="page-banner">
+	<!-- Banner Slider -->
+	<div class="hero-banner-slider">
+		<div class="banner-slide active" style="background-image: url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80');"></div>
+		<div class="banner-slide" style="background-image: url('https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=2015&q=80');"></div>
+		
+		<!-- Navigation Arrows -->
+		<button class="slider-nav slider-prev" aria-label="Previous slide">
+			<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+		</button>
+		<button class="slider-nav slider-next" aria-label="Next slide">
+			<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
+		</button>
+		
+		<!-- Bullet Indicators -->
+		<div class="slider-dots">
+			<button class="slider-dot active" data-slide="0" aria-label="Go to slide 1"></button>
+			<button class="slider-dot" data-slide="1" aria-label="Go to slide 2"></button>
+		</div>
+	</div>
+	
+	<div class="hexagon-bg" style="background-image: url('./image/hexagon-pattern.svg');"></div>
+	<div class="banner-glow-circle-1"></div>
+	<div class="banner-glow-circle-2"></div>
+	<div class="container page-banner-container">
+		<div class="glass-banner-card fade-up" style="max-width: 600px; padding: 40px;">
+			<span class="eyebrow">NĂNG LỰC ĐIỀU HÀNH</span>
+			<h1 style="margin: 0;">Hồ sơ năng lực</h1>
+		</div>
+	</div>
+</div>
+
+<!-- 2. Bento Capabilities Section -->
+<section class="section-padding" style="background-color: var(--bg-main);">
+	<div class="container">
+		<div class="section-title-wrap fade-up">
+			<span class="eyebrow">ĐÁNH GIÁ CHỈ SỐ</span>
+			<h2 class="section-title">Nền tảng bento chỉ số hiệu suất</h2>
+			<p class="section-desc">
+				Chúng tôi lượng hóa sự uy tín và năng lực hỗ trợ đầu tư bằng các mục tiêu chuyển dịch tăng trưởng thực tế.			</p>
+		</div>
+
+		<!-- Bento Grid -->
+		<div class="bento-grid">
+			<!-- Major card: occupies 2 cols x 2 rows -->
+			<div class="bento-card feature-card fade-up">
+				<!-- SVG Overlay Network diagram animation paths -->
+				<svg class="network-svg-overlay" viewBox="0 0 500 400">
+					<!-- Connector nodes path -->
+					<path d="M 60 180 L 160 90 L 280 240 L 400 130 L 220 280 Z" />
+					<circle cx="60" cy="180" r="6" fill="#C9A667" />
+					<circle cx="160" cy="90" r="6" fill="#E4C58C" />
+					<circle cx="280" cy="240" r="6" fill="#C9A667" />
+					<circle cx="400" cy="130" r="6" fill="#FFFFFF" />
+					<circle cx="220" cy="280" r="6" fill="#E4C58C" />
+				</svg>
+
+				<div>
+					<span class="eyebrow" style="color: var(--color-gold-light);">ĐIỂM MẠNH PHÁT TRIỂN</span>
+					<h3 style="color: #FFFFFF; font-size: 2.3rem;">
+						Bảo chứng bằng mạng lưới giao dịch toàn cầu					</h3>
+				</div>
+				<div>
+					<p style="font-size: 1.05rem; line-height: 1.8; opacity: 0.9; margin-bottom: 25px;">
+						Với dữ liệu kết nối tới hơn 120 quỹ đầu tư tư nhân trên toàn cầu, cùng hệ sinh thái đối tác đa ngành tại Việt Nam, chúng tôi có khả năng cấu trúc vốn nhanh chóng và rút ngắn thời gian tiếp cận dòng tiền chỉ trong vòng 60-90 ngày làm việc.					</p>
+					<a href="lien-he.html" class="cta-btn ghost" style="color: #FFFFFF; border-color: #FFFFFF;">
+						Kết nối cùng chuyên gia					</a>
+				</div>
+			</div>
+
+			<!-- Minor card 1 -->
+			
+<div class="bento-card fade-up">
+	<div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 25px;">
+		<!-- SVG Circle Progress Ring -->
+		<div class="progress-container" data-percent="94">
+			<svg class="progress-circle" width="60" height="60" viewBox="0 0 60 60">
+				<!-- Background Circle -->
+				<circle class="progress-ring-bg" cx="30" cy="30" r="24" />
+				<!-- Filled Animated Circle (stroke-dasharray="151") -->
+				<circle class="progress-ring-fill" cx="30" cy="30" r="24" />
+			</svg>
+			<div class="progress-number">94%</div>
+		</div>
+
+		<!-- Optional Icon Graphic -->
+					<div class="bento-icon-wrapper" style="color: var(--text-accent); width: 36px; height: 36px; display: flex; align-items: center;">
+				<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:100%;height:100%;"><polyline points="20 6 9 17 4 12"/></svg>			</div>
+			</div>
+
+	<!-- Info Specs -->
+	<h3 class="bento-card-title">Giao dịch thành công</h3>
+	<p style="color: var(--text-muted); font-size: 0.95rem; line-height: 1.65;">Tỷ lệ chốt kèo giao dịch và thống nhất điều khoản pháp lý đại diện thành công.</p>
+</div>
+
+			<!-- Minor card 2 -->
+			
+<div class="bento-card fade-up">
+	<div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 25px;">
+		<!-- SVG Circle Progress Ring -->
+		<div class="progress-container" data-percent="88">
+			<svg class="progress-circle" width="60" height="60" viewBox="0 0 60 60">
+				<!-- Background Circle -->
+				<circle class="progress-ring-bg" cx="30" cy="30" r="24" />
+				<!-- Filled Animated Circle (stroke-dasharray="151") -->
+				<circle class="progress-ring-fill" cx="30" cy="30" r="24" />
+			</svg>
+			<div class="progress-number">88%</div>
+		</div>
+
+		<!-- Optional Icon Graphic -->
+					<div class="bento-icon-wrapper" style="color: var(--text-accent); width: 36px; height: 36px; display: flex; align-items: center;">
+				<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:100%;height:100%;"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>			</div>
+			</div>
+
+	<!-- Info Specs -->
+	<h3 class="bento-card-title">Bảo toàn vốn nợ</h3>
+	<p style="color: var(--text-muted); font-size: 0.95rem; line-height: 1.65;">Chỉ số bảo toàn nguồn vốn an toàn trước các thay đổi vĩ mô lãi suất ngân hàng.</p>
+</div>
+
+			<!-- Minor card 3 -->
+			
+<div class="bento-card fade-up">
+	<div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 25px;">
+		<!-- SVG Circle Progress Ring -->
+		<div class="progress-container" data-percent="72">
+			<svg class="progress-circle" width="60" height="60" viewBox="0 0 60 60">
+				<!-- Background Circle -->
+				<circle class="progress-ring-bg" cx="30" cy="30" r="24" />
+				<!-- Filled Animated Circle (stroke-dasharray="151") -->
+				<circle class="progress-ring-fill" cx="30" cy="30" r="24" />
+			</svg>
+			<div class="progress-number">72%</div>
+		</div>
+
+		<!-- Optional Icon Graphic -->
+					<div class="bento-icon-wrapper" style="color: var(--text-accent); width: 36px; height: 36px; display: flex; align-items: center;">
+				<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:100%;height:100%;"><path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-5.67"/></svg>			</div>
+			</div>
+
+	<!-- Info Specs -->
+	<h3 class="bento-card-title">Tối ưu hóa chi phí</h3>
+	<p style="color: var(--text-muted); font-size: 0.95rem; line-height: 1.65;">Mức độ sụt giảm chi phí giao dịch trung bình nhờ cấu trúc liên doanh chuẩn chỉ.</p>
+</div>
+		</div>
+	</div>
+</section>
+
+<!-- 3. Expanded Capabilities Details Section -->
+<section class="section-padding" style="background-color: var(--bg-secondary); border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color);">
+	<div class="container">
+		<div class="grid-3">
+			<!-- Extra stat 1 -->
+			<div class="fade-up" style="display: flex; gap: 20px; align-items: flex-start;">
+				<div class="progress-container" data-percent="82" style="flex-shrink: 0;">
+					<svg class="progress-circle" width="60" height="60" viewBox="0 0 60 60">
+						<circle class="progress-ring-bg" cx="30" cy="30" r="24" />
+						<circle class="progress-ring-fill" cx="30" cy="30" r="24" />
+					</svg>
+					<div class="progress-number">82%</div>
+				</div>
+				<div>
+					<h4 style="font-family: var(--font-display); font-size: 1.3rem; text-transform: uppercase; margin-bottom: 10px;">Tính khả thi kỹ thuật</h4>
+					<p style="color: var(--text-muted); font-size: 0.88rem; line-height: 1.6;">Thẩm định hồ sơ đạt tỷ lệ phát triển thực thi chính xác cao.</p>
+				</div>
+			</div>
+
+			<!-- Extra stat 2 -->
+			<div class="fade-up" style="display: flex; gap: 20px; align-items: flex-start;">
+				<div class="progress-container" data-percent="91" style="flex-shrink: 0;">
+					<svg class="progress-circle" width="60" height="60" viewBox="0 0 60 60">
+						<circle class="progress-ring-bg" cx="30" cy="30" r="24" />
+						<circle class="progress-ring-fill" cx="30" cy="30" r="24" />
+					</svg>
+					<div class="progress-number">91%</div>
+				</div>
+				<div>
+					<h4 style="font-family: var(--font-display); font-size: 1.3rem; text-transform: uppercase; margin-bottom: 10px;">Tốc độ hoàn tất deal</h4>
+					<p style="color: var(--text-muted); font-size: 0.88rem; line-height: 1.6;">Tiết kiệm thời gian chuẩn bị và đàm phán dòng tiền tối ưu.</p>
+				</div>
+			</div>
+
+			<!-- Extra stat 3 -->
+			<div class="fade-up" style="display: flex; gap: 20px; align-items: flex-start;">
+				<div class="progress-container" data-percent="85" style="flex-shrink: 0;">
+					<svg class="progress-circle" width="60" height="60" viewBox="0 0 60 60">
+						<circle class="progress-ring-bg" cx="30" cy="30" r="24" />
+						<circle class="progress-ring-fill" cx="30" cy="30" r="24" />
+					</svg>
+					<div class="progress-number">85%</div>
+				</div>
+				<div>
+					<h4 style="font-family: var(--font-display); font-size: 1.3rem; text-transform: uppercase; margin-bottom: 10px;">Mạng lưới liên minh ngoại</h4>
+					<p style="color: var(--text-muted); font-size: 0.88rem; line-height: 1.6;">Mạng lưới phủ rộng các trung tâm vốn quy mô toàn cầu.</p>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+<!-- 4. CTA Block -->
+
+<section class="cta-section section-padding fade-up">
+	<!-- Background photo: business partnership / deal-signing -->
+	<div class="cta-bg-image" style="background-image: url('https://images.unsplash.com/photo-1752159684779-0639174cdfac?ixlib=rb-4.0.3&auto=format&fit=crop&w=2069&q=80');"></div>
+	<div class="cta-overlay"></div>
+
+	<!-- Hexagonal pattern vector background -->
+	<div class="hexagon-bg" style="background-image: url('./image/hexagon-pattern.svg'); opacity: 0.06;"></div>
+	
+	<div class="container">
+		<div class="cta-wrap" style="max-width: 800px; margin: 0 auto;">
+			<span class="eyebrow" style="color: var(--color-gold-light);">HỢP TÁC ĐẦU TƯ BỀN VỮNG</span>
+			<h2 style="color: #FFFFFF; font-family: var(--font-display);">Đồng hành cùng ANNAM PARTNERS trên hành trình kiến tạo giá trị</h2>
+			<p>
+				Chúng tôi cam kết đồng hành lâu dài cùng doanh nghiệp, tối ưu hoá cấu trúc vốn, kết nối các nguồn tài chính và mở rộng tiềm lực liên doanh toàn cầu.			</p>
+			
+			<div class="btn-group" style="justify-content: center;">
+				<a href="lien-he.html" class="cta-btn primary">
+					Liên hệ tư vấn					<svg width="12" height="12" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+				</a>
+				<a href="gioi-thieu.html" class="cta-btn ghost">
+					Về chúng tôi				</a>
+			</div>
+		</div>
+	</div>
+</section>
+
+
+</main><!-- #primary -->
+
+<footer class="site-footer">
+	<!-- Hexagonal pattern vector background -->
+	<div class="hexagon-bg" style="background-image: url('./image/hexagon-pattern.svg');"></div>
+	
+	<div class="container">
+		<div class="footer-top">
+			<!-- Column 1: Brand details -->
+			<div class="footer-col branding-col">
+				<div class="footer-logo" style="margin-bottom: 20px;">
+					<img src="./image/logo.svg" alt="go media" style="height: 48px; width: auto;" />
+				</div>
+				<p style="font-size: 0.9rem; line-height: 1.6; opacity: 0.85; margin-bottom: 15px;">
+					ANNAM PARTNERS - Tổ chức tư vấn đầu tư chuyên nghiệp hàng đầu. Kiến tạo giá trị gia tăng bền vững từ định hướng tầm nhìn chiến lược.				</p>
+				<span class="eyebrow" style="margin-bottom: 0; font-size: 0.65rem; color: var(--color-gold);">FROM VISION TO VALUE</span>
+			</div>
+
+			<!-- Column 2: Navigation Links -->
+			<div class="footer-col">
+				<h4 class="footer-widget-title">Liên kết</h4>
+									<ul class="footer-links">
+						<li><a href="index.html">Trang chủ</a></li>
+						<li><a href="gioi-thieu.html">Giới thiệu</a></li>
+						<li><a href="nang-luc.html">Năng lực</a></li>
+						<li><a href="du-an.html">Dự án</a></li>
+						<li><a href="lien-he.html">Liên hệ</a></li>
+					</ul>
+								</div>
+
+			<!-- Column 3: Corporate Services Links -->
+			<div class="footer-col">
+				<h4 class="footer-widget-title">Dịch vụ</h4>
+				<ul class="footer-links">
+					<li><a href="/dich-vu#structuring">Cấu trúc tài chính</a></li>
+					<li><a href="/dich-vu#ma">Tư vấn M&amp;A chuyên sâu</a></li>
+					<li><a href="/dich-vu#fundraising">Thu hút nguồn vốn ngoại</a></li>
+					<li><a href="/dich-vu#joint-venture">Hợp tác liên doanh lâu dài</a></li>
+				</ul>
+			</div>
+
+			<!-- Column 4: Address Details -->
+			<div class="footer-col">
+				<h4 class="footer-widget-title">Trụ sở chính</h4>
+				<ul class="footer-links" style="list-style: none; padding-left: 0;">
+					<li style="font-size: 0.9rem; opacity: 0.85; margin-bottom: 12px; display: flex; gap: 8px;">
+						<span style="color: var(--color-gold); font-weight: bold;">&#128205;</span>
+						<span>Tầng 18, Toà nhà Bitexco Office, Quận 1, TP. Hồ Chí Minh, Việt Nam</span>
+					</li>
+					<li style="font-size: 0.9rem; opacity: 0.85; margin-bottom: 12px; display: flex; gap: 8px;">
+						<span style="color: var(--color-gold); font-weight: bold;">&#128222;</span>
+						<span><a href="tel:+842838210000" style="opacity: 1; color: inherit;">+84 28 3821 0000</a></span>
+					</li>
+					<li style="font-size: 0.9rem; opacity: 0.85; margin-bottom: 12px; display: flex; gap: 8px;">
+						<span style="color: var(--color-gold); font-weight: bold;">&#9993;</span>
+						<span><a href="mailto:info@annampartners.vn" style="opacity: 1; color: inherit;">info@annampartners.vn</a></span>
+					</li>
+				</ul>
+			</div>
+		</div>
+
+		<!-- Footer Bottom Copyright Credits -->
+		<div class="footer-bottom">
+			<div class="footer-copyright">
+				&copy; 2026 go media. All rights reserved. Registered Investment Consultant.
+			</div>
+			<div class="footer-author" style="font-family: var(--font-eyebrow); font-size: 0.7rem; letter-spacing: 0.1em;">
+				DESIGNED BY <a href="https://gomedia.vn/" target="_blank" rel="noopener noreferrer" style="color: var(--color-gold-light); font-weight: 600;">GO MEDIA</a>
+			</div>
+		</div>
+	</div>
+</footer>
+
+<!-- Floating Contact Dock (hover to reveal) -->
+<div class="floating-dock" id="floating-dock">
+	<div class="dock-items" id="dock-items">
+		<a href="tel:+842838210000" class="dock-item" aria-label="Gọi ngay">
+			<span class="dock-item-label">Gọi ngay</span>
+			<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+				<path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+			</svg>
+		</a>
+		<a href="https://zalo.me/0382100000" target="_blank" rel="noopener noreferrer" class="dock-item" aria-label="Chat Zalo">
+			<span class="dock-item-label">Chat Zalo</span>
+			<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+				<path d="M12 2C6.48 2 2 5.92 2 10.5c0 2.68 1.5 5.07 3.8 6.5-.17.63-.6 2.18-.69 2.5-.11.39.16.39.33.28.14-.09 2.23-1.52 3.13-2.13.75.11 1.53.17 2.33.17 5.52 0 10-3.92 10-8.5S17.52 2 12 2zm5.5 7.5c-.28 0-.5-.22-.5-.5s.22-.5.5-.5.5.22.5.5-.22.5-.5.5zm-3.5 0c-.28 0-.5-.22-.5-.5s.22-.5.5-.5.5.22.5.5-.22.5-.5.5zm-3.5 0c-.28 0-.5-.22-.5-.5s.22-.5.5-.5.5.22.5.5-.22.5-.5.5z"/>
+			</svg>
+		</a>
+		<a href="mailto:info@annampartners.vn" class="dock-item" aria-label="Gửi Email">
+			<span class="dock-item-label">Gửi Email</span>
+			<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+				<path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+			</svg>
+		</a>
+				<!-- m.me mở thẳng app Messenger trên điện thoại, hoặc web Messenger trên máy tính -->
+		<a href="https://m.me/khoa74112" target="_blank" rel="noopener noreferrer" class="dock-item" aria-label="Chat Messenger">
+			<span class="dock-item-label">Chat Messenger</span>
+			<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+				<path d="M12 2C6.48 2 2 6.13 2 11.7c0 3.19 1.5 6.03 3.85 7.89.2.16.32.4.33.66l.07 2.16a.87.87 0 0 0 1.22.77l2.4-1.06c.2-.09.44-.11.66-.05.79.22 1.63.34 2.47.34 5.52 0 10-4.13 10-9.71C23 6.13 18.52 2 12 2zm.99 12.86-2.55-2.72-4.98 2.72 5.48-5.82 2.61 2.72 4.9-2.72-5.46 5.82z"/>
+			</svg>
+		</a>
+			</div>
+
+	<div class="dock-trigger" id="dock-trigger" role="button" tabindex="0" aria-label="Liên hệ">
+		<span class="dock-trigger-label">Liên hệ</span>
+		<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+			<path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+		</svg>
+	</div>
+</div>
+
+<!-- Facebook Messenger Customer Chat Plugin — nhớ thêm domain vào
+     "Tên miền được cho phép" trong Cài đặt Nhắn tin của Fanpage. -->
+<div id="fb-root"></div>
+<div id="fb-customer-chat" class="fb-customerchat"
+	 data-page_id="100024826712523"
+	 data-attribution="biz_inbox"></div>
+<script>
+	window.fbAsyncInit = function () {
+		FB.init( { xfbml: true, version: 'v19.0' } );
+	};
+	( function ( d, s, id ) {
+		var js, fjs = d.getElementsByTagName( s )[ 0 ];
+		if ( d.getElementById( id ) ) return;
+		js = d.createElement( s ); js.id = id;
+		js.src = 'https://connect.facebook.net/vi_VN/sdk/xfbml.customerchat.js';
+		fjs.parentNode.insertBefore( js, fjs );
+	} ( document, 'script', 'facebook-jssdk' ) );
+</script>
+
+
+<!-- GTranslate widget — must NOT use display:none; Google Translate iframe
+     needs to be in a rendered (even if invisible) container to initialise.
+     We push it off-screen instead. -->
+<div id="annam-gt-widget"
+     style="position:absolute;left:-9999px;top:-9999px;width:1px;height:1px;overflow:hidden;pointer-events:none;"
+     aria-hidden="true">
+	<div class="gtranslate_wrapper" id="gt-wrapper-17505284"></div></div>
+
+<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","./uploads/*","/wp-content/*","/wp-content/plugins/*","./*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+<script id="wp-hooks-js" src="/wp-includes/js/dist/hooks.min.js?ver=7496969728ca0f95732d"></script>
+<script id="wp-i18n-js" src="/wp-includes/js/dist/i18n.min.js?ver=781d11515ad3d91786ec"></script>
+<script id="wp-i18n-js-after">
+wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
+//# sourceURL=wp-i18n-js-after
+</script>
+<script id="swv-js" src="/wp-content/plugins/contact-form-7/includes/swv/js/index.js?ver=6.1.6"></script>
+<script id="contact-form-7-js-before">
+var wpcf7 = {
+    "api": {
+        "root": "http:\/\/go-media.local\/wp-json\/",
+        "namespace": "contact-form-7\/v1"
+    }
+};
+//# sourceURL=contact-form-7-js-before
+</script>
+<script id="contact-form-7-js" src="/wp-content/plugins/contact-form-7/includes/js/index.js?ver=6.1.6"></script>
+<script id="annam-theme-script-js-extra">
+var annamParams = {"ajaxurl":"/wp-admin/admin-ajax.php"};
+//# sourceURL=annam-theme-script-js-extra
+</script>
+<script id="annam-theme-script-js" src="./js/script.js?ver=1.1.0"></script>
+<script id="gt_widget_script_17505284-js-before">
+window.gtranslateSettings = /* document.write */ window.gtranslateSettings || {};window.gtranslateSettings['17505284'] = {"default_language":"vi","languages":["ar","zh-CN","nl","en","fr","de","it","pt","ru","es","vi"],"url_structure":"none","flag_style":"2d","wrapper_selector":"#gt-wrapper-17505284","alt_flags":[],"float_switcher_open_direction":"top","switcher_horizontal_position":"inline","flags_location":"\/wp-content\/plugins\/gtranslate\/flags\/"};
+//# sourceURL=gt_widget_script_17505284-js-before
+</script><script src="/wp-content/plugins/gtranslate/js/float.js?ver=3.1.1" data-no-optimize="1" data-no-minify="1" data-gt-orig-url="/nang-luc/" data-gt-orig-domain="go-media.local" data-gt-widget-id="17505284" defer></script><script id="wp-emoji-settings" type="application/json">
+{"baseUrl":"https://s.w.org/images/core/emoji/17.0.2/72x72/","ext":".png","svgUrl":"https://s.w.org/images/core/emoji/17.0.2/svg/","svgExt":".svg","source":{"concatemoji":"/wp-includes/js/wp-emoji-release.min.js?ver=7.0.1"}}
+</script>
+<script type="module">
+/*! This file is auto-generated */
+const a=JSON.parse(document.getElementById("wp-emoji-settings").textContent),o=(window._wpemojiSettings=a,"wpEmojiSettingsSupports"),s=["flag","emoji"];function i(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(o,JSON.stringify(t))}catch(e){}}function c(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0);const a=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);return t.every((e,t)=>e===a[t])}function p(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var n=e.getImageData(16,16,1,1);for(let e=0;e<n.data.length;e++)if(0!==n.data[e])return!1;return!0}function u(e,t,n,a){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!a(e,"\ud83e\u1fac8")}return!1}function f(e,t,n,a){let r;const o=(r="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):document.createElement("canvas")).getContext("2d",{willReadFrequently:!0}),s=(o.textBaseline="top",o.font="600 32px Arial",{});return e.forEach(e=>{s[e]=t(o,e,n,a)}),s}function r(e){var t=document.createElement("script");t.src=e,t.defer=!0,document.head.appendChild(t)}a.supports={everything:!0,everythingExceptFlag:!0},new Promise(t=>{let n=function(){try{var e=JSON.parse(sessionStorage.getItem(o));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+f.toString()+"("+[JSON.stringify(s),u.toString(),c.toString(),p.toString()].join(",")+"));",a=new Blob([e],{type:"text/javascript"});const r=new Worker(URL.createObjectURL(a),{name:"wpTestEmojiSupports"});return void(r.onmessage=e=>{i(n=e.data),r.terminate(),t(n)})}catch(e){}i(n=f(s,u,c,p))}t(n)}).then(e=>{for(const n in e)a.supports[n]=e[n],a.supports.everything=a.supports.everything&&a.supports[n],"flag"!==n&&(a.supports.everythingExceptFlag=a.supports.everythingExceptFlag&&a.supports[n]);var t;a.supports.everythingExceptFlag=a.supports.everythingExceptFlag&&!a.supports.flag,a.supports.everything||((t=a.source||{}).concatemoji?r(t.concatemoji):t.wpemoji&&t.twemoji&&(r(t.twemoji),r(t.wpemoji)))});
+//# sourceURL=/wp-includes/js/wp-emoji-loader.min.js
+</script>
+</body>
+</html>
